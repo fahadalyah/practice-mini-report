@@ -11,6 +11,11 @@ python -m streamlit run app.py
 
 A browser tab opens. If Streamlit asks for an email on first run, press Enter to skip.
 
+## Pages
+
+- `app.py`: the main dashboard.
+- `pages/1_Alerts.py`: lists every WARN or CRITICAL day for all missions, with a mission filter.
+
 ## How it works
 
 - `data/telemetry.csv`: one row per mission per day (fuel %, oxygen %, power kW).
